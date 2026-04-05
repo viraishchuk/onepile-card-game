@@ -84,4 +84,4 @@ Moved pile 4 onto pile 1
 
 Designing the card hierarchy around an abstract `AllCards` class made it straightforward to add the Joker as a special case without touching the core matching logic — that was a practical lesson in why polymorphism matters. I also learned how tricky file I/O error handling is when the data file may not exist yet on first run.
 
-Built by Vira Ishchuk · Aberystwyth University · BSc Computer Science · Year 2
+Built by Vira Ishchuk · Aberystwyth University · BSc Computer Science · Year 1
