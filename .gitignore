@@ -1,0 +1,42 @@
+# Compiled Java output
+*.class
+/out/
+/bin/
+/build/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# Eclipse project files
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans project files
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# macOS system files
+.DS_Store
+
+# Runtime data — game results are generated at runtime, not source code
+game_results.txt
+
+# Environment / secret files
+.env
+*.env
+secrets.properties
+
+# Generated JavaDoc (can be regenerated from source)
+/JavaDoc/
