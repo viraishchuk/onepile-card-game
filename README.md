@@ -4,7 +4,7 @@ A command-line implementation of the Onepile solitaire card game, where the goal
 
 ## Why I built it
 
-This was my individual assignment for CS module at Aberystwyth University. The problem was to design and implement a working card game in Java using object-oriented principles — inheritance, polymorphism, and file I/O — from scratch.
+This was my individual assignment for CS module at Aberystwyth University. The problem was to design and implement a working card game in Java using object-oriented principles — inheritance, polymorphism, and file I/O.
 
 ## Tech stack
 
